@@ -22,7 +22,7 @@ class AlertRepository implements AlertRepositoryInterface
         $alert = Alert::findOrFail($id);
 
         $alert->update([
-            'is_resolved' => true
+            'resolved' => true
         ]);
 
         return $alert;

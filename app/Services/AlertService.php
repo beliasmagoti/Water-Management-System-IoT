@@ -19,7 +19,7 @@ class AlertService
             'device_id' => $deviceId,
             'type' => $type,
             'message' => $message,
-            'is_resolved' => false,
+            'resolved' => false,
             'timestamp' => now(),
         ]);
     }

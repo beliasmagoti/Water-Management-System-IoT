@@ -10,7 +10,7 @@ class Alert extends Model
         'device_id',
         'type',
         'message',
-        'is_resolved',
+        'resolved',
         'timestamp'
     ];
 
