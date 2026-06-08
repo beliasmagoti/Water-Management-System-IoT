@@ -1,1 +1,292 @@
 *.sqlite*
+# Laravel specific
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.env.local
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+/.fleet
+.DS_Store
+Thumbs.db
+/.phpunit.cache
+
+# Composer
+composer.phar
+composer.lock
+/auth.json
+
+# PHPUnit
+/.phpunit.result.cache
+/phpunit.xml
+.phpunit.cache/
+
+# Laravel Sail
+/sail
+
+# Laravel IDE helpers
+_ide_helper.php
+.phpstorm.meta.php
+
+# Logs
+*.log
+/storage/logs/*.log
+/storage/logs/laravel*.log
+
+# Session files
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+
+# Cache files
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# Compiled JavaScript files
+/public/js/*.js
+/public/css/*.css
+/public/mix-manifest.json
+/mix-manifest.json
+
+# Laravel Spark
+/spark
+
+# Laravel Nova
+/nova
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+*.swp
+*.swo
+
+# PHPStorm
+.idea/*
+*.iml
+
+# NetBeans
+/nbproject/
+
+# Environmental files
+.env.*.local
+.env.*.php
+
+# Testing
+/coverage
+/coverage.xml
+/phpunit.xml
+.phpunit.result.cache
+/testbench.yaml
+
+# Backup files
+*.bak
+*.old
+*.orig
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.7z
+
+# Docker
+docker-compose.override.yml
+/.docker
+/Dockerfile
+/docker-compose*.yml
+!docker-compose.yml
+
+# IDE files
+/.vscode
+/.idea
+/phpstorm.yaml
+*.sublime-*
+
+# Temporary files
+/tmp
+/temp
+*.tmp
+*.temp
+
+# Certificates
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.accdb
+
+# Modbus/Industrial specific logs
+/modbus_logs/
+/modbus_debug.log
+/industrial_comms.log
+
+# MQTT temporary files
+/mqtt_temp/
+/mqtt_subscriber.pid
+
+# Service provider specific
+/.service_provider
+/.deployment
+
+# Production assets
+/public/build/
+/public/assets/
+
+# Package lock files (keep one but not both)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Laravel Telescope
+/telescope
+
+# Laravel Horizon
+/horizon
+
+# Laravel Pulse
+/pulse
+
+# PHP CS Fixer
+.php-cs-fixer.cache
+
+# PHPStan
+/phpstan.neon
+/phpstan.neon.dist
+
+# Laravel Envoy
+/envoy
+
+# Laravel Shift
+/shift
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+build/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+
+# Profiling files
+*.gcno
+*.gcda
+*.gcov
+
+# php-coveralls
+coveralls-upload.json
+
+# code coverage
+clover.xml
+
+# Vagrant
+.vagrant/
+
+# Laravel Dusk
+/tests/Browser/console.log
+/tests/Browser/screenshots/
+/tests/Browser/logs/
+
+# Debug Bar
+_debugbar_*
+
+# PostgreSQL
+*.pgdump
+*.pgdump.gz
+
+# MySQL
+*.sql
+*.dump
+
+# Redis
+*.rdb
+*.aof
+
+# Supervisor logs
+/supervisor.log
+/worker.log
+
+# Queue logs
+/failed_jobs.log
+/horizon.log
+
+# Custom application files
+/water_management.sql
+/backup_*.sql
+/database_backup/
+
+# Sensitive configuration files
+/config/mqtt_custom.php
+/config/modbus_custom.php
+/config/services_custom.php
+
+# SSH keys
+*.pem
+*.ppk
+*.p12
+*.pfx
+id_rsa*
+id_dsa*
+*.key
+
+# API keys files
+api_keys.json
+api_keys.php
+.secrets/
+
+# Certificates
+/certs/
+/ssl/
+
+# Uploaded files
+/public/uploads/
+/storage/app/public/uploads/
+/storage/app/uploads/
+
+# Temporary test files
+/test_output/
+/test_results/
