@@ -10,11 +10,15 @@
     "license": "MIT",
     "require": {
         "php": "^8.3",
+        "aldas/modbus-tcp-client": "^3.6",
         "inertiajs/inertia-laravel": "^3.0",
         "laravel/framework": "^13.7",
+        "laravel/reverb": "^1.10",
         "laravel/sanctum": "^4.0",
         "laravel/tinker": "^3.0",
-        "laravel/wayfinder": "^0.1.14"
+        "laravel/wayfinder": "^0.1.14",
+        "php-mqtt/client": "^2.3",
+        "php-mqtt/laravel-client": "^1.8"
     },
     "require-dev": {
         "fakerphp/faker": "^1.24",

@@ -22,9 +22,6 @@ return new class extends Migration
 
     $table->float('total_volume')->nullable();
 
-    $table->float('pressure')->nullable();
-
-    $table->float('temperature')->nullable();
 
     $table->timestamps();
     });

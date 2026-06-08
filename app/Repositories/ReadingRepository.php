@@ -7,12 +7,12 @@ use App\Interface\ReadingRepositoryInterface;
 
 class ReadingRepository implements ReadingRepositoryInterface
 {
-    public function create(array $data)
+    public function create(array $data): Reading
     {
         return Reading::create($data);
     }
 
-    public function latestByDevice(int $deviceId)
+    public function latestByDevice(int $deviceId): ?Reading
     {
         return Reading::where('device_id', $deviceId)
             ->latest()
@@ -22,7 +22,15 @@ class ReadingRepository implements ReadingRepositoryInterface
     public function getByDevice(int $deviceId)
     {
         return Reading::where('device_id', $deviceId)
-            ->latest()
-            ->paginate(20);
+            ->orderBy('created_at', 'desc')
+            ->paginate(50);
+    }
+
+    public function getByDeviceAndDateRange(int $deviceId, $startDate, $endDate)
+    {
+        return Reading::where('device_id', $deviceId)
+            ->whereBetween('created_at', [$startDate, $endDate])
+            ->orderBy('created_at', 'asc')
+            ->get();
     }
 }

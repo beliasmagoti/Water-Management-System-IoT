@@ -9,12 +9,14 @@ class Reading extends Model
 
     protected $fillable = [
         'device_id',
-        'temperature',
-        'pressure',
         'flow_rate',
         'total_volume',
        
         
+    ];
+    protected $casts = [
+        'flow_rate' => 'float',
+        'total_volume' => 'float',
     ];
     public function device()
 {

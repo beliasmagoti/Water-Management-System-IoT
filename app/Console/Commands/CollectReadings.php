@@ -17,7 +17,9 @@ class CollectReadings extends Command
         $devices = Device::all();
 
         foreach ($devices as $device) {
-            $readingService->collect($device);
+            // pass an empty options array as the second argument to satisfy the
+            // ReadingService::collect method which requires two parameters
+            $readingService->collect($device, []);
         }
 
         $this->info('Readings collected successfully.');

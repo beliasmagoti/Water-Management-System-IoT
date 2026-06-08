@@ -14,18 +14,21 @@ return new class extends Migration
       Schema::create('devices', function (Blueprint $table) {
     $table->id();
 
-    $table->string('name');
+    $table->string('name')->required();
 
     $table->string('serial_number')->required()->unique();
+    $table->string('mqtt_broker_host')->required();
+    $table->integer('mqtt_broker_port')->required();
+    $table->string('mqtt_topic')->required()->unique();
 
-    $table->string('location')->nullable();
+    $table->string('location')->required();
 
-    $table->string('ip_address');
+    $table->string('ip_address')->nullable();
 
-    $table->integer('slave_id');
+    $table->integer('slave_id')->required();
 
     $table->boolean('is_online')->default(true);
-
+     $table->index('mqtt_broker_host');
     $table->timestamps();
     });
     }
@@ -38,3 +41,4 @@ return new class extends Migration
         Schema::dropIfExists('devices');
     }
 };
+

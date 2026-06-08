@@ -3,27 +3,26 @@
 namespace App\Services;
 
 use App\Models\Device;
+use App\Events\ReadingCreated;
 use App\Interface\ReadingRepositoryInterface;
 
 class ReadingService
 {
     public function __construct(
-        private ModbusService $modbus,
         private ReadingRepositoryInterface $readingRepository
     ) {}
 
-    public function collect(Device $device)
+    public function collect(Device $device, array $data)
     {
-        $data = $this->modbus->readFlowMeter();
-
-        return $this->readingRepository->create([
+        $reading = $this->readingRepository->create([
             'device_id'    => $device->id,
-            'temperature'  => $data['temperature'],
-            'pressure'     => $data['pressure'],
             'flow_rate'    => $data['flow_rate'],
             'total_volume' => $data['total_volume'],
-            'timestamp'    => now(),
         ]);
+
+        event(new ReadingCreated($reading));
+
+        return $reading;
     }
 
     public function getLatestReading(int $deviceId)
